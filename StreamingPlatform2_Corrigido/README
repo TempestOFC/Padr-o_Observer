@@ -1,0 +1,162 @@
+Você pode usar o README abaixo diretamente no GitHub:
+
+📺 Plataforma de Streaming com Observer Pattern
+📖 Descrição
+
+Este projeto simula uma plataforma de vídeo on-demand inspirada na Netflix utilizando o padrão de projeto Observer.
+
+O sistema permite que usuários se inscrevam em um ou mais gêneros de conteúdo e recebam notificações automáticas sempre que um novo filme ou série for adicionado ao gênero escolhido.
+
+🎯 Objetivo
+
+Demonstrar a aplicação do padrão de projeto Observer em Java através de um sistema de notificações para uma plataforma de streaming.
+
+Os usuários podem escolher quais gêneros desejam acompanhar e serão notificados apenas quando novos conteúdos desses gêneros forem adicionados.
+
+🏗️ Padrão de Projeto Utilizado
+Observer
+
+O padrão Observer estabelece uma relação entre um objeto observado (Subject) e vários objetos observadores (Observers).
+
+Quando ocorre uma alteração no Subject, todos os Observers cadastrados são notificados automaticamente.
+
+Aplicação no Projeto
+Componente	Classe
+Subject	Plataforma
+Observer	Usuario
+Dados Notificados	Conteudo
+📂 Estrutura do Projeto
+src
+└── main
+    └── java
+        └── com
+            └── streaming
+                ├── Main.java
+                │
+                ├── model
+                │   ├── Usuario.java
+                │   ├── Conteudo.java
+                │   └── Genero.java
+                │
+                ├── observer
+                │   ├── Observer.java
+                │   └── Subject.java
+                │
+                └── service
+                    └── Plataforma.java
+📋 Funcionalidades
+Cadastro de usuários
+Cadastro de conteúdos
+Inscrição em gêneros específicos
+Remoção de inscrições
+Notificações automáticas
+Controle de múltiplos usuários
+Filtro de notificações por gênero
+🎬 Gêneros Disponíveis
+ACAO
+COMEDIA
+TERROR
+ANIME
+FICCAO_CIENTIFICA
+🧩 Principais Classes
+Usuario
+
+Representa os usuários da plataforma.
+
+Responsabilidades:
+
+Armazenar nome do usuário
+Armazenar gêneros inscritos
+Receber notificações
+Conteudo
+
+Representa um filme ou série.
+
+Atributos:
+
+Título
+Gênero
+Genero
+
+Enumeração que define os gêneros disponíveis.
+
+Observer
+
+Interface responsável por receber notificações.
+
+Método:
+
+update(Conteudo conteudo)
+Subject
+
+Interface responsável pelo gerenciamento dos observadores.
+
+Métodos:
+
+registrarObserver()
+removerObserver()
+notificarObservers()
+Plataforma
+
+Classe principal do sistema.
+
+Responsável por:
+
+Registrar usuários
+Adicionar conteúdos
+Disparar notificações
+🚀 Exemplo de Funcionamento
+Usuários cadastrados
+Usuário	Gêneros
+João	Ação
+Maria	Anime
+Carlos	Terror
+Ana	Comédia
+Pedro	Ação
+Conteúdo adicionado
+John Wick (AÇÃO)
+Usuários notificados
+João
+Pedro
+Conteúdo adicionado
+Naruto (ANIME)
+Usuários notificados
+Maria
+▶️ Execução
+Compilar
+javac *.java
+Executar
+java Main
+
+Ou execute diretamente pela sua IDE:
+
+IntelliJ IDEA
+Eclipse
+VS Code
+📊 UML
+
+O projeto possui:
+
+Interface Observer
+Interface Subject
+Classe Usuario
+Classe Plataforma
+Classe Conteudo
+Enum Genero
+
+O relacionamento principal segue o padrão Observer, onde a Plataforma notifica automaticamente os usuários inscritos quando novos conteúdos são adicionados.
+
+📚 Conceitos Aplicados
+Programação Orientada a Objetos (POO)
+Encapsulamento
+Interfaces
+Enumerações
+Padrão Observer
+Coleções Java (List)
+👨‍💻 Autor
+Victor Hugo Marques Leite
+Projeto desenvolvido para fins acadêmicos com o objetivo de demonstrar a implementação do padrão Observer em uma plataforma de streaming.
+
+📄 Licença
+
+Projeto de uso educacional e acadêmico. Pode ser utilizado livremente para estudos e aprendizado.
